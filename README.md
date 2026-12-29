@@ -100,7 +100,7 @@ Comparing products across shopping sites usually means dozens of open tabs and c
 ### Track Prices
 
 - Just visit a product you already pinned — the price is recorded automatically, once per day (saved products count toward the 10-product free limit; revisiting an existing product never adds a record or uses another slot)
-- Set a **target price** in the dashboard; when a visit brings the price to or below it, you get a desktop notification. It fires once per crossing — no repeated nagging
+- Set a **target price** (Pro) in the dashboard; when a visit brings the price to or below it, you get a desktop notification. It fires once per crossing — no repeated nagging
 - Open the dashboard for the trend chart, the 30-day drop summary, or **Compare** (Pro) to overlay multiple products
 - Add a **note** and **tags** in the dashboard to remember why an item is worth waiting for
 
@@ -116,7 +116,7 @@ Comparing products across shopping sites usually means dozens of open tabs and c
 2. Check the preview panel and edit or pick the fields you want to keep.
 3. The item is saved in your browser; repeated links are merged into a single entry.
 4. Revisit the same product and its price is recorded automatically, one point per day.
-5. When it drops to your target you get a desktop notification, and the dashboard charts the trend.
+5. With Pro active, when it drops to your target you get a desktop notification, and the dashboard charts the trend.
 
 All extraction and storage happen locally in your browser. Network access is limited to two optional cases: (1) when you activate or validate a Pro license key, the extension contacts the license server with your key and basic browser metadata (browser, language, timezone); (2) when the popup or dashboard shows a saved product thumbnail, your browser loads that image directly from the original store's URL. No webpage content or captured data is ever uploaded.
 

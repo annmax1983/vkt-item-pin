@@ -100,7 +100,7 @@ Comparar productos entre tiendas suele significar decenas de pestañas abiertas 
 ### Seguir precios
 
 - Abre de nuevo un producto ya guardado: el precio se registra solo, un punto por día como máximo (el plan gratuito permite guardar hasta 10 productos; volver a registrar el precio de un producto ya guardado no añade un registro ni consume otra plaza)
-- Define un **precio objetivo** en el panel: cuando una visita lleve el precio a ese valor o por debajo, verás una notificación del sistema, una sola vez por cruce y sin repetirse
+- Define un **precio objetivo** (Pro) en el panel: cuando una visita lleve el precio a ese valor o por debajo, verás una notificación del sistema, una sola vez por cruce y sin repetirse
 - Abre el panel para ver la gráfica de tendencia, el resumen de bajadas de 30 días, o usa **Comparar** (Pro) para superponer varios productos
 - Usa **nota** y **etiquetas** para recordar por qué merece la pena esperar
 

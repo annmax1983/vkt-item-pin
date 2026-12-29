@@ -100,7 +100,7 @@ Comparer des produits entre sites marchands, c'est souvent des dizaines d'onglet
 ### Suivre les prix
 
 - Rouvrez simplement une fiche déjà enregistrée : le prix est relevé automatiquement, un point par jour maximum (le plan gratuit permet d'enregistrer jusqu'à 10 produits ; relever à nouveau le prix d'un produit déjà enregistré n'ajoute aucun enregistrement et ne consomme aucune place supplémentaire)
-- Définissez un **prix cible** dans le tableau de bord : quand une visite amène le prix à ce niveau ou en dessous, une notification système s'affiche, une seule fois par franchissement et sans répétition
+- Définissez un **prix cible** (Pro) dans le tableau de bord : quand une visite amène le prix à ce niveau ou en dessous, une notification système s'affiche, une seule fois par franchissement et sans répétition
 - Ouvrez le tableau de bord pour le graphique de tendance et le bilan des baisses sur 30 jours, ou utilisez **Comparer** (Pro) pour superposer plusieurs produits
 - Utilisez **note** et **étiquettes** pour garder en tête pourquoi le produit vaut l'attente
 

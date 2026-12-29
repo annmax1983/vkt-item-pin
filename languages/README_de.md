@@ -100,7 +100,7 @@ Produktvergleiche über Einkaufsseiten hinweg bedeuten meist Dutzende offene Tab
 ### Preise verfolgen
 
 - Ein bereits gespeichertes Produkt einfach erneut öffnen – der Preis wird automatisch erfasst, höchstens ein Punkt pro Tag (der Gratisplan erlaubt bis zu 10 gespeicherte Produkte; beim erneuten Erfassen eines bereits gespeicherten Produkts wird kein neuer Eintrag angelegt und kein weiterer Platz belegt)
-- Im Dashboard einen **Zielpreis** setzen: Bringt ein Besuch den Preis auf oder unter diesen Wert, erscheint eine Desktop-Benachrichtigung – einmal pro Überschreitung, ohne Wiederholungen
+- Im Dashboard einen **Zielpreis** (Pro) setzen: Bringt ein Besuch den Preis auf oder unter diesen Wert, erscheint eine Desktop-Benachrichtigung – einmal pro Überschreitung, ohne Wiederholungen
 - Dashboard öffnen für Trend-Chart und 30-Tage-Bilanz oder **Vergleichen** (Pro) nutzen, um mehrere Produkte zu überlagern
 - **Notiz** und **Tags** festhalten, warum sich Warten lohnt
 
